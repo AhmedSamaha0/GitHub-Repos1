@@ -1,0 +1,68 @@
+.container .get-repos{
+    padding: 20px;
+    display: flex;
+    background-color: #EEE;
+    justify-content: center;
+    align-items: center;
+}
+.container .get-repos input{
+    padding: 7px;
+    width: 250px;
+    border: none;
+    border-radius: 4px 0px 0px 4px;
+    font-size: 1.125rem;
+    outline: none;
+}
+.container .get-repos button{
+    padding: 7px;
+    background-color: #276eda;
+    color: #fff;
+    border-radius: 0px 4px 4px 0;
+}
+.container .get-repos button:focus{
+    box-shadow: none;
+}
+.container .show-data{
+    padding: 0px 15px;
+    background-color: #e0e0e0;
+}
+.error{
+    color: #f12424;
+}
+.repo{
+    padding: 5px;
+}
+.repo:not(:last-child){
+    border-bottom: 1px solid #99999991;
+}
+.repo p{
+    font-size: 1rem;
+    margin: auto;
+}
+.repo .fa-star{
+    color:#fff220;
+    font-size: 18px;
+}
+.repo .btn{
+    color: #fff;
+    background-color: #276eda;
+}
+.repo .btn:focus{
+    box-shadow: none;
+}
+
+@media  screen and (max-width: 575px) {
+    .get-repos{
+        flex-direction: column;
+    }
+    .container .get-repos input{
+        width: 300px;
+        border-radius: 4px 4px 0 0;
+        border: 1px solid #276eda;
+        border-bottom: none;
+    }
+    .container .get-repos button{
+        width: 300px;
+        border-radius: 0px 0px 4px 4px;
+    }
+}
